@@ -43,8 +43,8 @@ Fields: `sub`, `bezel`, `main1`, `main2`, `main3`. It writes `*.patched.dec.bin`
 
 ## What you need
 
-- A Switch Lite that can run Hekate (RCM-exploitable or modchipped)
-- Lockpick_RCM, to dump **your own** console's `prod.keys`
+- A **modchipped** Switch Lite that boots Hekate. Every Switch Lite uses the patched Mariko SoC, so there's no RCM exploit for it and a modchip is the only way to run Hekate.
+- Lockpick_RCM, run as a payload from Hekate, to dump **your own** console's `prod.keys`. Despite its name, it doesn't need RCM.
 - NxNandManager on a Windows PC
 
 This repo contains **no keys, no dumps and no console-specific data**, and it never should. Don't open issues or pull requests that include your `prod.keys`, PRODINFO files or serial number.
