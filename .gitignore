@@ -1,0 +1,11 @@
+# Never commit console-specific data or keys
+*.keys
+*.bin
+*.dec
+*.enc
+PRODINFO*
+!tools/
+RAWNAND*
+BOOT0
+BOOT1
+__pycache__/
