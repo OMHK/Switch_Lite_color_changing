@@ -48,3 +48,7 @@ Fields: `sub`, `bezel`, `main1`, `main2`, `main3`. It writes `*.patched.dec.bin`
 - NxNandManager on a Windows PC
 
 This repo contains **no keys, no dumps and no console-specific data**, and it never should. Don't open issues or pull requests that include your `prod.keys`, PRODINFO files or serial number.
+
+## License
+
+[MIT](LICENSE). Free to use, modify and share, with no warranty.
